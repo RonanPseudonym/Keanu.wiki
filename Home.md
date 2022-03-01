@@ -43,7 +43,7 @@ A positive keyword, like `poggers`, will increment CHUNGUS by one. Negative keyw
 
 Here are the supported incrementing keywords:
 ```
-["chad", "based", "redpilled", "poggers", "chungus", "keanu", "elon", "musk", "harambe"]
+["chad", "based", "redpilled", "poggers", "foot", "chungus", "keanu", "elon", "musk", "harambe"]
 ```
 
 And the decrementing keywords:
