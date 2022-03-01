@@ -51,11 +51,21 @@ And the decrementing keywords:
 ["virgin", "cringe", "bluepilled", "woman", "tiktok", "sus", "l"]
 ```
 
+The `ded` keyword will set the value of your variable to zero, and the `floop` keyword will flip the signing.
+
 Finally, the `ratio` keyword will multiply your variable by two. Please note this ignores Order of Operations and is purely procedural, much like how people do math on Reddit.
 
-### I/O
+### Random
+The `im so random` keyword will increment the proceeding variable by a pseudorandom number from 1 to 100, seeded with the startup time of the program. It's used like this:
 
-At the moment, only output is supported. This is done with the `gimme some` statement. For example:
+```
+CHUNGUS is soooo random
+```
+
+Please note the 4 (four) `o`s, any other number of `o`s will not suffice.
+
+### I/O
+Output is rendered with the `gimme some` statement. For example:
 ```
 gimme some CHUNGUS
 ````
@@ -69,6 +79,12 @@ gimme some space man
 Command. Similarly, to print a newline use:
 ```
 gimme some new shit
+```
+
+Input is taken with the `mmm whatcha say` keyword. It will ask for a character with the `> ` prompt, and return the ASCII value of the inputted character. It will then increment the specified variable by that amount. It's used like any other variable modifier. For example:
+
+```
+CHUNGUS is mmm whatcha say
 ```
 
 ### Conditionals
