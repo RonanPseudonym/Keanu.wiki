@@ -82,6 +82,15 @@ more based than | >
 less based than | <
 as based as     | ==
 not as based as | !=
+ratio           | a % b == 0
+```
+
+So, a simple if statement would be structured like:
+
+```
+is CHUNGUS more based than FLOPPA
+    ...
+nvm
 ```
 
 ### Loops
