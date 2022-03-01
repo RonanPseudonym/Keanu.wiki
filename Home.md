@@ -56,11 +56,17 @@ Finally, the `ratio` keyword will multiply your variable by two. Please note thi
 ### I/O
 
 At the moment, only output is supported. This is done with the `gimme some` statement. For example:
-`gimme some CHUNGUS`
+```
+gimme some CHUNGUS
+````
 
 This will print the ASCII value of `CHUNGUS`, without a line termination. To print `CHUNGUS` as an integer, suffix the command with `fr`.
 
-To print a space, use the `gimme some space man` command. Similarly, to print a newline use `gimme some new shit`.
+To print a space, use the 
+```
+gimme some space man
+``` command. Similarly, to print a newline use 
+```gimme some new shit```.
 
 ### Conditionals
 
