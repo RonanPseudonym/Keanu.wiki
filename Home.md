@@ -65,8 +65,11 @@ This will print the ASCII value of `CHUNGUS`, without a line termination. To pri
 To print a space, use the 
 ```
 gimme some space man
-``` command. Similarly, to print a newline use 
-```gimme some new shit```.
+``` 
+Command. Similarly, to print a newline use:
+```
+gimme some new shit
+```
 
 ### Conditionals
 
