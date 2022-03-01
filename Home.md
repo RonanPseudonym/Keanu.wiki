@@ -182,4 +182,4 @@ nvm
 gimme some new shit
 ```
 
-I hope you enjoyed this tutorial!
+Thank you for supporting the Keanu project, and have a nice day.
