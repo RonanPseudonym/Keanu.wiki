@@ -13,7 +13,11 @@ Keanu features rich, unique syntax. Here's a basic walkthrough:
 
 ### Delaration
 
-Variables are declared with the syntax `oh lawd [name] comin`. Every variable must be uppercase, in order to best simulate screaming.
+Variables are declared with the syntax: 
+```
+oh lawd [name] comin
+```
+Every variable must be uppercase, in order to best simulate screaming.
 
 Every variable is a signed integer, which can be used to store a character in ASCII form as well as a number. 
 
