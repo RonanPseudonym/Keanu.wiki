@@ -66,6 +66,7 @@ If `CHUNGUS` is 3 and `FLOPPA` is 2, the result will be `32`.
  -------    -------
      |        |
      \-> 32 <-/
+```
 
 Finally, the `ratio` keyword will multiply your variable by two. Please note this ignores Order of Operations and is purely procedural, much like how people do math on Reddit.
 
