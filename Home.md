@@ -53,6 +53,20 @@ And the decrementing keywords:
 
 The `ded` keyword will set the value of your variable to zero, and the `floop` keyword will flip the signing.
 
+The `communist` keyword will conjoin two numbers, like so:
+```
+CHUNGUS is communist FLOPPA
+```
+If `CHUNGUS` is 3 and `FLOPPA` is 2, the result will be `32`.
+
+```
+ CHUNGUS     FLOPPA 
+ -------    -------
+|   3   |  |   2   |
+ -------    -------
+     |        |
+     \-> 32 <-/
+
 Finally, the `ratio` keyword will multiply your variable by two. Please note this ignores Order of Operations and is purely procedural, much like how people do math on Reddit.
 
 ### Random
